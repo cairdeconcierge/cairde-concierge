@@ -21,7 +21,7 @@ export default function PricingCard() {
           </p>
 
           <div className="w-full mb-[36px]">
-            <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-stretch gap-6 md:grid-cols-3">
+            <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-stretch gap-6  lg:grid-cols-3">
               {PACKAGESPRICING.map((pkg, index) => (
                 <Reveal key={pkg.title} delay={index * 100} className="h-full">
                   <div
@@ -73,8 +73,8 @@ export default function PricingCard() {
                         Standard: {pkg.standard}
                       </p> */}
 
-                      <p className="mt-1 font-body text-[17px] font-semibold leading-[140%] text-[#1C2A38] md:text-[18px]">
-                        Standard: {pkg.price}
+                      <p className="mt-1 font-body text-[20px] font-bold leading-[140%] text-[#1C2A38] md:text-[18px]">
+                        {pkg.price}
                       </p>
 
                       {/* Book Now Button */}

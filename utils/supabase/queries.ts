@@ -1,4 +1,4 @@
-import type { BlogPost } from "./types";
+import type { BlogPost, Review } from "./types";
 import { dummyBlogPosts } from "./dummy";
 
 const isSupabaseConfigured =
@@ -66,4 +66,29 @@ export async function getAllBlogSlugs(): Promise<string[]> {
   }
 
   return (data ?? []).map((row: { slug: string }) => row.slug);
+}
+
+/**
+ * Published reviews for the landing page. Returns an empty list when
+ * Supabase isn't configured or the query fails, so the section simply
+ * hides instead of showing placeholder testimonials.
+ */
+export async function getPublishedReviews(limit = 6): Promise<Review[]> {
+  if (!isSupabaseConfigured) return [];
+
+  const supabase = await getSupabaseClient();
+  const { data, error } = await supabase
+    .from("reviews")
+    .select("*")
+    .eq("published", true)
+    .order("sort_order", { ascending: true })
+    .order("created_at", { ascending: false })
+    .limit(limit);
+
+  if (error) {
+    console.error("Error fetching reviews:", error.message);
+    return [];
+  }
+
+  return data ?? [];
 }

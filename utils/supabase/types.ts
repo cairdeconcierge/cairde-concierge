@@ -19,6 +19,17 @@ export type BlogPost = {
   created_at: string;
 };
 
+export type Review = {
+  id: string;
+  name: string;
+  relation: string | null;
+  rating: number;
+  quote: string;
+  published: boolean;
+  sort_order: number;
+  created_at: string;
+};
+
 export type Database = {
   public: {
     Tables: {
@@ -26,6 +37,12 @@ export type Database = {
         Row: BlogPost;
         Insert: Omit<BlogPost, "id" | "created_at">;
         Update: Partial<Omit<BlogPost, "id" | "created_at">>;
+        Relationships: [];
+      };
+      reviews: {
+        Row: Review;
+        Insert: Omit<Review, "id" | "created_at">;
+        Update: Partial<Omit<Review, "id" | "created_at">>;
         Relationships: [];
       };
     };

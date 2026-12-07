@@ -21,6 +21,12 @@ export default async function AdminLayout({ children }: { children: React.ReactN
             <Link href="/admin" className="font-semibold text-[#1C2A38]">
               Blog admin
             </Link>
+            <Link
+              href="/admin/reviews"
+              className="text-[14px] text-[#43586C] hover:text-[#1C2A38]"
+            >
+              Reviews
+            </Link>
           </div>
           <form action={signOut}>
             <button type="submit" className="text-[14px] text-[#43586C]">

@@ -1,5 +1,5 @@
 import { createSupabaseServerClient } from "./server";
-import type { BlogPost } from "./types";
+import type { BlogPost, Review } from "./types";
 
 export async function getAllBlogPostsAdmin(): Promise<BlogPost[]> {
   const supabase = await createSupabaseServerClient();
@@ -30,4 +30,20 @@ export async function getBlogPostByIdAdmin(id: string): Promise<BlogPost | null>
   }
 
   return data;
+}
+
+export async function getAllReviewsAdmin(): Promise<Review[]> {
+  const supabase = await createSupabaseServerClient();
+  const { data, error } = await supabase
+    .from("reviews")
+    .select("*")
+    .order("sort_order", { ascending: true })
+    .order("created_at", { ascending: false });
+
+  if (error) {
+    console.error("Error fetching reviews (admin):", error.message);
+    return [];
+  }
+
+  return data ?? [];
 }

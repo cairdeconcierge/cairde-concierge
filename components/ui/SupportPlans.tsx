@@ -30,7 +30,7 @@ const supportPlans = [
   },
   {
     icon: "/images/Icon-5.png",
-    title: "Works alongside careers",
+    title: "Works alongside carers",
     description:
       "Happy to complement existing home care or family support no overlap, no confusion.",
   },

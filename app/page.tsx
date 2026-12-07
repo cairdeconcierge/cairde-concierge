@@ -8,9 +8,16 @@ import Journey from "@/components/home/Journey";
 import Offer from "@/components/home/Offer";
 import Package from "@/components/home/Package";
 import Process from "@/components/home/Process";
+import Reviews from "@/components/home/Reviews";
 import Sign from "@/components/home/Sign";
+import { getPublishedReviews } from "@/utils/supabase/queries";
 
-export default function Home() {
+// Re-fetch reviews from Supabase at most once a minute
+export const revalidate = 60;
+
+export default async function Home() {
+  const reviews = await getPublishedReviews();
+
   return (
     <>
       <Header />
@@ -32,6 +39,7 @@ export default function Home() {
       <Reveal>
         <Journey />
       </Reveal>
+      <Reviews reviews={reviews} />
       <Reveal>
         <Faq />
       </Reveal>

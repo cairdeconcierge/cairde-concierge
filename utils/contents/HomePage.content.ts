@@ -233,7 +233,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     label: "TikTok",
-    href: "https://www.tiktok.com/@cairde_concierge?_r=1&_t=ZN-99Msn0DAH47",
+    href: "https://www.tiktok.com/@cairde.concierge",
     icon: "tiktok",
   },
   {
@@ -257,7 +257,7 @@ export const services: Service[] = [
     id: "lifestyle-assistance",
     title: "Lifestyle Assistance",
     description: "Preserving routine, comfort, and independence at home.",
-    image: "/images/image-1.jpg",
+    image: "/images/img.jpg",
     alt_text: "A carer and an older woman chatting in a bright sitting room",
     link: "/More-services",
   },
@@ -266,7 +266,7 @@ export const services: Service[] = [
     title: "Companionship & Social Engagement",
     description:
       "Bringing joy, connection, and meaningful conversation into every day.",
-    image: "/images/social-engagement.jpg",
+    image: "/images/img-2.jpg",
     alt_text: "Two women talking together on a garden terrace",
     link: "/More-services",
   },
@@ -274,7 +274,7 @@ export const services: Service[] = [
     id: "support-plans",
     title: "Personalised Support Plans",
     description: "Flexible support that evolves with your family's needs.",
-    image: "/images/image-3.jpg",
+    image: "/images/img-3.jpg",
     alt_text: "A carer reviewing a plan with an older woman at home",
     link: "/More-services",
   },
@@ -282,7 +282,7 @@ export const services: Service[] = [
     id: "accompaniment",
     title: "Accompaniment & Companionship",
     description: "Preserving routine, comfort, and independence at home.",
-    image: "/images/accompany.jpg",
+    image: "/images/img-4.jpg",
     alt_text: "A carer walking beside an older woman outdoors",
     link: "/More-services",
   },
@@ -291,7 +291,7 @@ export const services: Service[] = [
     title: "Transport & Errands Support",
     description:
       "Keeping seniors connected to their community, routines, and appointments.",
-    image: "/images/image-6.jpg",
+    image: "/images/img-5.jpg",
     alt_text: "A carer helping an older woman into a car",
     link: "/More-services",
   },
@@ -299,7 +299,7 @@ export const services: Service[] = [
     id: "care-coordination",
     title: "Care Coordination Services",
     description: "Streamlining the details so you can focus on being a family.",
-    image: "/images/image-7.jpg",
+    image: "/images/img-6.jpg",
     alt_text: "A carer taking notes beside an older woman",
     link: "/More-services",
   },
@@ -308,7 +308,7 @@ export const services: Service[] = [
     title: "Administrative & Virtual Support",
     description:
       "Remote digital support and appointment coordination for families near and far.",
-    image: "/images/image-8.jpg",
+    image: "/images/img-7.jpg",
     alt_text: "A carer helping an older woman with paperwork at a bookshelf",
     link: "/More-services",
   },
@@ -385,7 +385,7 @@ export const PACKAGESPRICING = [
 
   {
     type: "trial",
-    hours: "Single 2-hour visit",
+    hours: "minimum 2-hour",
     title: "Trial Visit",
     description:
       "New to Cairde? Start with a single 2-hour visit, no commitment, just a chance to meet your companion and see if we're the right fit.",
@@ -395,7 +395,7 @@ export const PACKAGESPRICING = [
       "No ongoing commitment",
     ],
     // standard: "€65/hour",
-    price: "€80/ hour",
+    price: "€70/ hour",
     featured: false,
     bookingUrl:
       "https://app.acuityscheduling.com/schedule.php?owner=40896029&appointmentType=100643778",
@@ -415,7 +415,7 @@ export const PACKAGESPRICING = [
       "No recurring commitment",
     ],
     // standard: "€50/hour",
-    price: "€65/hour · 4-hour minimum",
+    price: "€55/hour ",
     featured: false,
     bookingUrl:
       "https://app.acuityscheduling.com/schedule.php?owner=40896029&appointmentType=100643861",
@@ -531,6 +531,17 @@ export const Project = [
     ],
     price: "From €1,000",
     priceNote: "Final quote depends on scope",
+  },
+  {
+    id: "call-companion",
+    tag: "Companionship",
+    title: "Call Companion",
+    subtitle: "A friendly, regular voice on the phone.",
+    intro:
+      "A friendly, regular voice on the phone: two 15-minute calls a week with the same companion, at times that suit.Conversation and company, not a medical or emergency check..",
+    details: [],
+    price: "€25/week (€108/month, billed monthly)",
+    priceNote: "Billed monthly",
   },
 ];
 
@@ -871,49 +882,49 @@ export const Services = [
 export const moreServices = [
   {
     id: "lifestyle-assistance",
-    image: "/images/image-1.jpg",
+    image: "/images/img.jpg",
     title: "Lifestyle Assistance",
     text: "Daily life should be enjoyed, not managed. We provide personalised, day-to-day support designed to keep seniors living comfortably and confidently in their own homes. Whether it's running errands, grocery shopping, handling light housework, or keeping track of daily routines, we handle the details so your loved one can focus on what brings them joy. Our goal is to make daily life easier while preserving independence, dignity, and quality of life.",
     link: "www.w3school.com",
   },
   {
     id: "companionship-social",
-    image: "/images/social-engagement.jpg",
+    image: "/images/img-2.jpg",
     title: "Companionship & Social Engagement",
     text: "Meaningful connection is vital to health and happiness. We offer more than just a watchful eye; we provide genuine companionship that brightens daily life. Whether it's sharing a deep conversation, enjoying a favourite hobby, organising a birthday dinner outing, playing a board game, or taking a stroll through the neighbourhood, we focus on creating uplifting interactions that help seniors feel deeply valued, connected, and heard.",
     link: "www.w3school.com",
   },
   {
     id: "personalised-support-plans",
-    image: "/images/image-3.jpg",
+    image: "/images/img-3.jpg",
     title: "Personalised Support Plans",
     text: "No two seniors are alike, and neither are our support plans. We collaborate closely with you and your loved one to design a customised roadmap that respects their unique preferences, daily routines, and lifestyle. As life changes, we adapt right along with you. From managing daily schedules and coordinating services to keeping long-distance families informed and connecting you with trusted community resources, we handle the logistics so you can focus on being a family.",
     link: "www.w3school.com",
   },
   {
     id: "accompaniment-companionship",
-    image: "/images/accompany.jpg",
+    image: "/images/img-4.jpg",
     title: "Accompaniment & Companionship",
     text: "Dignified companionship for hospital appointments, outpatient clinics, family gatherings, and community social activities.",
     link: "www.w3school.com",
   },
   {
     id: "transport-errands-support",
-    image: "/images/image-6.jpg",
+    image: "/images/img-5.jpg",
     title: "Transport & Errands Support",
     text: "True independence relies on freedom of movement. We ensure seniors never have to miss an appointment or skip an outing. From navigating medical visits to running errands like grocery shopping, prescription collection, post office runs, dry-cleaning collections and light domestic tidying, to enjoying social events, we provide seamless, door-to-door assistance.We do not provide transportation for clients in our own vehicle, nor do we drive clients' personal vehicles. All travel to appointments or social events is done via public transport or taxis, paid for by the client.",
     link: "www.w3school.com",
   },
   {
     id: "care-coordination",
-    image: "/images/image-7.jpg",
+    image: "/images/img-6.jpg",
     title: "Care Coordination Services",
     text: "Navigating the logistics of senior life shouldn't be a source of stress. We provide organised, non-medical support to help seniors and their families manage daily responsibilities, appointments, and external services with ease. As your dedicated point of contact, we keep tasks scheduled, information organised, and communication clear, giving you total clarity without the clinical feel.",
     link: "www.w3school.com",
   },
   {
     id: "administrative-virtual-support",
-    image: "/images/image-8.jpg",
+    image: "/images/img-7.jpg",
     title: "Administrative & Virtual Support",
     text: "At Cairde Concierge, we offer a 100% virtual administration support service to families across Ireland and the diaspora abroad. You don't need to be local to Dublin to use this we handle everything securely online and via phone.",
     link: "www.w3school.com",

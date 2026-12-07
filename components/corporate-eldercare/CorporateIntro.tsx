@@ -7,7 +7,7 @@ export default function CorporateIntro() {
             <p className="text-[#43586C] text-[16px] md:text-[18px] lg:text-[20px] leading-[160%] font-body mb-[20px]">
               In Ireland, a significant portion of the workforce belongs to
               the &quot;Sandwich Generation&quot; — employees juggling
-              demanding careers while managing the logistics, medical
+              demanding carers while managing the logistics, medical
               appointments, and complex state paperwork for their ageing
               parents. Unexpected eldercare challenges cause significant
               workplace stress, unplanned absenteeism, and employee burnout.
